@@ -1,0 +1,13 @@
+services:
+  ffmpeg-whisper:
+    build: .
+    container_name: ffmpeg-whisper-test
+    volumes:
+      - ./audio:/workspace/audio
+      - ./output:/workspace/output
+      - ./scripts:/workspace/scripts
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
+    environment:
+      - WHISPER_MODEL_PATH=/workspace/models/ggml-base.bin

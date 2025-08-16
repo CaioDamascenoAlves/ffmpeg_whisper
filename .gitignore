@@ -1,0 +1,42 @@
+# Arquivos de áudio (exemplo - usuários vão adicionar os próprios)
+audio/*.mp3
+audio/*.wav
+audio/*.ogg
+audio/*.flac
+!audio/.gitkeep
+
+# Resultados de transcrição
+output/*
+!output/.gitkeep
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Modelos Whisper baixados (são grandes)
+models/*.bin
+!models/.gitkeep
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node
+node_modules/
